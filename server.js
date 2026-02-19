@@ -4,7 +4,6 @@ import fs from 'node:fs/promises'
 // import { getContentType } from './utils/getContentType.js'
 
 const PORT = 8000
-
 const __dirname = import.meta.dirname
 
 const server = http.createServer(async (req, res) => {
